@@ -1,0 +1,130 @@
+{
+  "enrollments": [
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20221038"
+          },
+          "course_code": {
+            "S": "GIC-CC"
+          },
+          "full_name": {
+            "S": "Sopheap Sothiphak"
+          },
+          "class_group": {
+            "S": "C"
+          },
+          "score": {
+            "N": "78"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20221038"
+          },
+          "course_code": {
+            "S": "GIC-OS"
+          },
+          "full_name": {
+            "S": "Sopheap Sothiphak"
+          },
+          "class_group": {
+            "S": "C"
+          },
+          "score": {
+            "N": "81"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20221038"
+          },
+          "course_code": {
+            "S": "GIC-DB"
+          },
+          "full_name": {
+            "S": "Sopheap Sothiphak"
+          },
+          "class_group": {
+            "S": "C"
+          },
+          "score": {
+            "N": "69"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20990001"
+          },
+          "course_code": {
+            "S": "GIC-CC"
+          },
+          "full_name": {
+            "S": "Classmate One"
+          },
+          "class_group": {
+            "S": "A"
+          },
+          "score": {
+            "N": "90"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20990001"
+          },
+          "course_code": {
+            "S": "GIC-OS"
+          },
+          "full_name": {
+            "S": "Classmate One"
+          },
+          "class_group": {
+            "S": "A"
+          },
+          "score": {
+            "N": "72"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "student_id": {
+            "S": "e20990002"
+          },
+          "course_code": {
+            "S": "GIC-CC"
+          },
+          "full_name": {
+            "S": "Classmate Two"
+          },
+          "class_group": {
+            "S": "B"
+          },
+          "score": {
+            "N": "64"
+          }
+        }
+      }
+    }
+  ]
+}
