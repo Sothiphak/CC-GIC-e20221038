@@ -127,6 +127,6 @@ One suggestion an AI tool gave you and how you checked it.
 
 ## Clean up
 
-- [ ] Stack `cf-lab-stack` deleted.
-- [ ] `terraform destroy` finished with *Destroy complete*.
+- [x] Stack `cf-lab-stack` deleted.
+- [x] `terraform destroy` finished with *Destroy complete*.
 
