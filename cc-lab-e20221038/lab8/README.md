@@ -59,5 +59,3 @@ Lab 8: cost estimation of a three-tier web application with AWS Pricing Calculat
    It shows which parts cost the most while the design is still easy to change. I can compare options, set a budget and avoid an unexpected monthly bill.
 
 ## AI note (optional)
-
-I used Claude (AI) to fill in the calculator, capture screenshots and draft this report. The shared link was reopened to confirm the monthly total of 328.58 USD.

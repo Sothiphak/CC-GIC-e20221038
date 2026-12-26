@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: tickets-web
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels: {app: tickets-web}
   template:
@@ -12,7 +12,7 @@ spec:
     spec:
       containers:
         - name: tickets-web
-          image: tickets-web:v2
+          image: 707274434562.dkr.ecr.us-east-1.amazonaws.com/tickets-web:v2
           ports:
             - containerPort: 80
           env:
@@ -23,7 +23,7 @@ spec:
             - name: NODE_NAME
               valueFrom: {fieldRef: {fieldPath: spec.nodeName}}
             - name: TEAM_CODE
-              value: "none"
+              value: "T2-HT9Y"
           readinessProbe:
             httpGet: {path: /whoami, port: 80}
           lifecycle:
