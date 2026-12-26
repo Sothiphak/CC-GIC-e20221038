@@ -76,8 +76,8 @@ I used Claude to run the lab: it created the resources with the AWS CLI in Cloud
 
 ## Clean up
 
-- [ ] ECS service and cluster deleted.
-- [ ] Load balancer and target group deleted.
-- [ ] Cloud9 environment (or EC2 build instance) deleted.
-- [ ] ECR repository deleted.
-- [ ] Security groups `ecs-task-sg` and `alb-sg` deleted.
+- [x] ECS service and cluster deleted.
+- [x] Load balancer and target group deleted.
+- [x] Cloud9 environment (or EC2 build instance) deleted.
+- [x] ECR repository deleted.
+- [x] Security groups `ecs-task-sg` and `alb-sg` deleted.
