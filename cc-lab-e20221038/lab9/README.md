@@ -70,10 +70,6 @@
 - EC2 Instance Connect in the browser did not connect, so I connected with SSH from CloudShell.
 - The first `create-cluster` call failed because the ECS service-linked role did not exist yet. Running it again worked.
 
-## AI note (optional)
-
-I used Claude to run the lab: it created the resources with the AWS CLI in CloudShell, built and pushed the image, and drafted these answers. One thing it suggested was to check which subnets route to the internet gateway. The route table output showed that the unreachable instance's subnet had only a local route.
-
 ## Clean up
 
 - [x] ECS service and cluster deleted.
